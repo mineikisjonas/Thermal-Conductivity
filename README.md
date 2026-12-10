@@ -21,7 +21,7 @@ thermocouple data before uploading to an Excel CSV file.
 - Agilent 34970A
 
 ## Getting Started
-1. Open `Thermal Conductivity.vi` in NI LabVIEW.
+1. Open `Thermal Conductivity.vi` or 'Resistance Characterization' in NI LabVIEW.
 2. Inspect the front panel and block diagram.
 
 ## Author
