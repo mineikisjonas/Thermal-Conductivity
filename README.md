@@ -21,10 +21,8 @@ thermocouple data before uploading to an Excel CSV file.
 - Agilent 34970A
 
 ## Getting Started
-1. Open `Resistance Characterization` in NI LabVIEW to monitor resistance shifts based on temperature.
+1. Open `Thermal Conductivity` in NI LabVIEW to monitor resistance shifts based on watt density.
 2. Follow the instructions on the front panel to set the parameters for the block diagram.
-3. Open `Thermal Conductivity` in NI LabVIEW to monitor resistance shifts based on watt density.
-4. Follow the instructions on the front panel to set the parameters for the block diagram.
 
 ## Author
 Jonas Mineikis - Electrical Engineering | University of Illinois Urbana-Champaign
