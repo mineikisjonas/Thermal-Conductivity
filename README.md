@@ -1,5 +1,19 @@
 # Thermal Conductivity Test Automation
 
+## Program Screenshots
+
+### Front Panel
+![Front Panel](Screenshots/Front_Panel.png)
+
+### Block Diagram
+![Block Diagram](Screenshots/Block_Diagram.png)
+
+### PID Control
+![PID Control](Screenshots/PID_Control.png)
+
+### Data Logging
+![Data Logging](Screenshots/Data_Logging.png)
+
 ## Project Overview
 Developed a LabVIEW application to automate thermal conductivity
 testing on medium voltage tubular heaters through closed-loop PID 
