@@ -21,7 +21,7 @@ thermocouple data before uploading to an Excel CSV file.
 - Agilent 34970A
 
 ## Getting Started
-1. Install the [Agilent 34970A](url) and [Chroma 62012P-80-60](url) Labview drivers.
+1. Install the [Agilent 34970A]([url](https://sine.ni.com/apps/utf8/niid_web_display.download_page?p_id_guid=014F4CD7EF78136AE0440003BA7CCD71)) and [Chroma 62012P-80-60]([url](https://www.chromaate.com/en/data_center/62000p_series_dc_power_supply)) Labview drivers.
 2. Download the States.ctl file.
 3. Open `Thermal Conductivity` in NI LabVIEW and follow the instructions on the front panel.
 
