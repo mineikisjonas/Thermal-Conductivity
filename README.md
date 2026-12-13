@@ -5,9 +5,24 @@ Developed a LabVIEW application to automate thermal conductivity
 testing on medium voltage tubular heaters through closed-loop PID 
 power control, data acquisition, and Excel CSV documentation. 
 
-These applications communicate with a Chroma 62012P DC Power Supply
+The application communicates with a Chroma 62012P DC Power Supply
 to regulate power output and an Agilent 34970 Data Logger to collect
 thermocouple data before uploading to an Excel CSV file.
+
+## Engineering Impact
+
+This LabVIEW application is projected to save up to 
+32 hours of manual labor per test while improving consistency, repeatability, and data collection 
+efficiency.
+
+## Key Features
+- Closed-loop PID power control
+- Configurable wattage set points and testing intervals
+- Multichannel thermocouple data acquisition
+- Voltage, current, power, and temperature monitoring
+- State machine-based program architecture
+- CSV data logging for post-test analysis
+- Configurable data sampling intervals
 
 ## Program Screenshots
 
@@ -29,7 +44,7 @@ Configures column headers and initializes the PID control loop.
 ![Start Up State](Screenshots/Start%20Up%20State.png)
 
 ### Set Point State
-Changes wattage set points.
+Manages transitions between wattage set points.
 
 ![Set Point State](Screenshots/Set%20Point%20State.png)
 
@@ -43,18 +58,9 @@ Maintains the state machine between data logging and set point operations.
 
 ![Do Nothing State](Screenshots/Do%20Nothing%20State.png)
 
-## Key Features
-- Closed-loop PID power control
-- Configurable wattage set points and testing intervals
-- Multichannel thermocouple data acquisition
-- Voltage, current, power, and temperature monitoring
-- State machine-based program architecture
-- CSV data logging for post-test analysis
-- Configurable data sampling intervals
-
 ## Technologies and Instrumentation Used
-- NI LabVIEW 2026 64 Bit
-- NI Visa
+- NI LabVIEW 2026 (64-Bit)
+- NI-Visa
 - Thermocouples
 - Microsoft Excel
 - Chroma 62012P
@@ -62,7 +68,7 @@ Maintains the state machine between data logging and set point operations.
 - PID Control
 
 ## Getting Started
-1. Install the [Agilent 34970A](https://sine.ni.com/apps/utf8/niid_web_display.download_page?p_id_guid=014F4CD7EF78136AE0440003BA7CCD71) and [Chroma 62012P-80-60](https://www.chromaate.com/en/data_center/62000p_series_dc_power_supply) Labview drivers.
+1. Install the [Agilent 34970A](https://sine.ni.com/apps/utf8/niid_web_display.download_page?p_id_guid=014F4CD7EF78136AE0440003BA7CCD71) and [Chroma 62012P-80-60](https://www.chromaate.com/en/data_center/62000p_series_dc_power_supply) LabVIEW drivers.
 2. Download the `States.ctl` file.
 3. Open `Thermal Conductivity.vi` in NI LabVIEW and follow the instructions on the front panel.
 
