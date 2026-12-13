@@ -13,7 +13,7 @@ thermocouple data before uploading to an Excel CSV file.
 - Closed-loop PID power control
 - Configurable wattage set points and testing intervals
 - Multichannel thermocouple data acquisition
-- Real-time voltage, current, power, and temperature monitoring
+- Voltage, current, power, and temperature monitoring
 - State machine-based program architecture
 - CSV data logging for post-test analysis
 - Configurable data sampling intervals
