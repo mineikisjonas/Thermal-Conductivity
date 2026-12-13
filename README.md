@@ -1,5 +1,13 @@
 # Thermal Conductivity Test Automation
 
+## Project Overview
+Developed a LabVIEW application to automate thermal conductivity
+testing on medium voltage tubular heaters through closed-loop PID 
+power control, data acquisition, and Excel CSV documentation. 
+
+These applications communicate with a Chroma 62012P DC Power Supply
+to regulate power output and an Agilent 34970 Data Logger to collect
+thermocouple data before uploading to an Excel CSV file.
 
 ## Program Screenshots
 
@@ -34,15 +42,6 @@ Handles periodic measurement acquisition and automated data logging.
 Maintains the state machine between scheduled operations.
 
 ![Do Nothing State](Screenshots/Do%20Nothing%20State.png)
-
-## Project Overview
-Developed a LabVIEW application to automate thermal conductivity
-testing on medium voltage tubular heaters through closed-loop PID 
-power control, data acquisition, and Excel CSV documentation. 
-
-These applications communicate with a Chroma 62012P DC Power Supply
-to regulate power output and an Agilent 34970 Data Logger to collect
-thermocouple data before uploading to an Excel CSV file.
 
 ## Key Features
 - Closed-loop PID power control
