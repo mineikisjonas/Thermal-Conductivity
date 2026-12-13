@@ -12,34 +12,34 @@ thermocouple data before uploading to an Excel CSV file.
 ## Program Screenshots
 
 ### Front Panel
-User interface for configuring experimental parameters and monitoring real-time measurements.
+User interface
 
 ![Front Panel](Screenshots/Front%20Panel.png)
 
 ### Block Diagram
-Overall program architecture integrating PID control, instrument communication, and automated data acquisition.
+Program Architecture
 
 ![Block Diagram](Screenshots/Block%20Diagram.png)
 
 ## State Machine Architecture
 
 ### Start Up State
-Initializes instrumentation and prepares the system for automated testing.
+Configures column headers and initializes the PID control loop.
 
 ![Start Up State](Screenshots/Start%20Up%20State.png)
 
 ### Set Point State
-Manages transitions between configured experimental power set points.
+Changes wattage set points.
 
 ![Set Point State](Screenshots/Set%20Point%20State.png)
 
 ### Log Data State
-Handles periodic measurement acquisition and automated data logging.
+Periodically uploads data to an Excel CSV file.
 
 ![Log Data State](Screenshots/Log%20Data%20State.png)
 
 ### Do Nothing State
-Maintains the state machine between scheduled operations.
+Maintains the state machine between data logging and set point operations.
 
 ![Do Nothing State](Screenshots/Do%20Nothing%20State.png)
 
