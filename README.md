@@ -11,14 +11,21 @@ thermocouple data before uploading to an Excel CSV file.
 
 ## Key Features
 - Closed-loop PID power control
-- Temperature, current, voltage, and power monitoring
-- Automated DAQ and logging to an Excel CSV file
+- Configurable wattage set points and testing intervals
+- Multichannel thermocouple data acquisition
+- Real-time voltage, current, power, and temperature monitoring
+- State machine-based program architecture
+- CSV data logging for post-test analysis
+- Configurable data sampling intervals
 
 ## Technologies and Instrumentation Used
 - NI LabVIEW 2026 64 Bit
+- NI Visa
+- Thermocouples
 - Microsoft Excel
 - Chroma 62012P
 - Agilent 34970A
+- PID Control
 
 ## Getting Started
 1. Install the [Agilent 34970A](https://sine.ni.com/apps/utf8/niid_web_display.download_page?p_id_guid=014F4CD7EF78136AE0440003BA7CCD71) and [Chroma 62012P-80-60](https://www.chromaate.com/en/data_center/62000p_series_dc_power_supply) Labview drivers.
