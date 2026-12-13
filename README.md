@@ -1,18 +1,39 @@
 # Thermal Conductivity Test Automation
 
+
 ## Program Screenshots
 
 ### Front Panel
-![Front Panel](Screenshots/Front_Panel.png)
+User interface for configuring experimental parameters and monitoring real-time measurements.
+
+![Front Panel](Screenshots/Front%20Panel.png)
 
 ### Block Diagram
-![Block Diagram](Screenshots/Block_Diagram.png)
+Overall program architecture integrating PID control, instrument communication, and automated data acquisition.
 
-### PID Control
-![PID Control](Screenshots/PID_Control.png)
+![Block Diagram](Screenshots/Block%20Diagram.png)
 
-### Data Logging
-![Data Logging](Screenshots/Data_Logging.png)
+## State Machine Architecture
+
+### Start Up State
+Initializes instrumentation and prepares the system for automated testing.
+
+![Start Up State](Screenshots/Start%20Up%20State.png)
+
+### Set Point State
+Manages transitions between configured experimental power set points.
+
+![Set Point State](Screenshots/Set%20Point%20State.png)
+
+### Log Data State
+Handles periodic measurement acquisition and automated data logging.
+
+![Log Data State](Screenshots/Log%20Data%20State.png)
+
+### Do Nothing State
+Maintains the state machine between scheduled operations.
+
+![Do Nothing State](Screenshots/Do%20Nothing%20State.png)
 
 ## Project Overview
 Developed a LabVIEW application to automate thermal conductivity
