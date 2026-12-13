@@ -1,9 +1,9 @@
 # Thermal Conductivity Test Automation
 
 ## Project Overview
-Developed two LabVIEW applications to automate thermal conductivity
-testing through closed-loop PID power control, data acquisition,
-and Excel documentation. 
+Developed a LabVIEW application to automate thermal conductivity
+testing on medium voltage tubular heaters through closed-loop PID 
+power control, data acquisition, and Excel CSV documentation. 
 
 These applications communicate with a Chroma 62012P DC Power Supply
 to regulate power output and an Agilent 34970 Data Logger to collect
@@ -21,8 +21,9 @@ thermocouple data before uploading to an Excel CSV file.
 - Agilent 34970A
 
 ## Getting Started
-1. Open `Thermal Conductivity` in NI LabVIEW to monitor resistance shifts based on watt density.
-2. Follow the instructions on the front panel to set the parameters for the block diagram.
+1. Install the [Agilent 34970A](url) and [Chroma 62012P-80-60](url) Labview drivers.
+2. Download the States.ctl file.
+3. Open `Thermal Conductivity` in NI LabVIEW and follow the instructions on the front panel.
 
 ## Author
 Jonas Mineikis - Electrical Engineering | University of Illinois Urbana-Champaign
